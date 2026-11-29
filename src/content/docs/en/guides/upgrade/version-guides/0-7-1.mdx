@@ -1,0 +1,24 @@
+---
+i18nReady: true
+title: "Upgrade: v0.7.1"
+description: Upgrade StudioCMS to v0.7.1
+topic: guides
+sidebar:
+  label: v0.7.1
+  badge:
+    text: NEW
+    variant: success
+  order: 999973
+---
+
+import QuickUpdate from '~/components/QuickUpdate.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+<QuickUpdate />
+
+## Bug Fixes & Improvements
+
+- Refactored internal i18n loading logic to replace dynamic translation loading with static loading.
+- Update user profile handling to omit sensitive fields and streamline data structure.
+- Adds auth check to Taxonomy Search API endpoint.
+- Updates dependencies to the latest versions for improved stability and security.
