@@ -1,0 +1,24 @@
+---
+i18nReady: true
+title: "Mise à niveau : v0.7.1"
+description: Mettre à niveau StudioCMS vers la v0.7.1
+topic: guides
+sidebar:
+  label: v0.7.1
+  badge:
+    text: NOUVEAU
+    variant: success
+  order: 999973
+---
+
+import QuickUpdate from '~/components/QuickUpdate.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+<QuickUpdate />
+
+## Corrections de bugs et améliorations
+
+- Remaniement de la logique interne de chargement i18n afin de remplacer le chargement dynamique des traductions par un chargement statique.
+- Mise à jour de la gestion des profils utilisateur pour omettre les champs sensibles et simplifier la structure des données.
+- Ajout d’une vérification d’authentification pour le point de terminaison de l’API de recherche de taxonomie.
+- Mise à jour des dépendances vers les dernières versions pour une meilleure stabilité et sécurité.
